@@ -2,11 +2,10 @@ package Vigil::Debug;
 
 use strict;
 use warnings;
-use 5.010;
 use Fcntl qw(:flock);
 use Time::HiRes ();
 
-our $VERSION = '0.01';
+our $VERSION = '1.0.0';
 
 sub new {
     my ($class, %opts) = @_;
